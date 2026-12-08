@@ -13,17 +13,12 @@ Sou estudante de Análise e Desenvolvimento de Sistemas na CESAR School e técni
 ![N.E.X.U.S. — núcleo de processamento](nexus.svg)
 
 ### [N.E.X.U.S.](https://github.com/Nicolasnat/N.E.X.U.S)
-Assistente de IA descrito no repositório, com integração a ferramentas, modelos locais e recursos de automação. **Python · IA · automação**
+Assistente de IA descrito no repositório, com integração a ferramentas, modelos locais e recursos de automação. **Python · IA · automação** **Status: desenvolvimento temporariamente pausado.**
 
 ![Origem — módulos conectados](origem.svg)
 
 ### [Projeto Integrador Origem](https://github.com/Nicolasnat/Projeto-Integrador-Origem)
 Projeto acadêmico colaborativo de marketplace para a economia criativa e o artesanato de Pernambuco. O repositório reúne frontend, backend e um módulo de recomendação. **TypeScript · Next.js · PostgreSQL · Python**
-
-![NicFlix — quadro cinematográfico](nicflix.svg)
-
-### [NicFlix](https://github.com/Nicolasnat/NicFlix)
-Projeto educacional em andamento inspirado em plataformas de streaming, com componentes de frontend e backend. **TypeScript · React · Node.js**
 
 ### [ArenaMatch](https://github.com/Nicolasnat/match-eventos) · [Residência Capgemini](https://github.com/Nicolasnat/residencia-capgemini)
 Projetos colaborativos acadêmicos. ArenaMatch explora a divulgação de eventos; a residência inclui uma aplicação de reservas de hotel desenvolvida em equipe. Consulte os repositórios para o escopo de cada projeto.
