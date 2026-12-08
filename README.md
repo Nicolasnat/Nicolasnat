@@ -25,8 +25,6 @@ Projeto acadêmico colaborativo de marketplace para a economia criativa e o arte
 ### [NicFlix](https://github.com/Nicolasnat/NicFlix)
 Projeto educacional em andamento inspirado em plataformas de streaming, com componentes de frontend e backend. **TypeScript · React · Node.js**
 
-![Arena de projetos e sistemas](sirproject.svg)
-
 ### [ArenaMatch](https://github.com/Nicolasnat/match-eventos) · [Residência Capgemini](https://github.com/Nicolasnat/residencia-capgemini)
 Projetos colaborativos acadêmicos. ArenaMatch explora a divulgação de eventos; a residência inclui uma aplicação de reservas de hotel desenvolvida em equipe. Consulte os repositórios para o escopo de cada projeto.
 
