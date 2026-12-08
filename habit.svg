@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" role="img" aria-labelledby="title desc">
+<title id="title">Habit Tracker</title><desc id="desc">Composição geométrica IGNIS em preto, vermelho, laranja e ciano.</desc>
+<defs>
+ <linearGradient id="hot" x2="1" y2="1"><stop stop-color="#FF1744"/><stop offset=".55" stop-color="#FF6D00"/><stop offset="1" stop-color="#FFD600"/></linearGradient>
+ <linearGradient id="metal" x2=".8" y2="1"><stop stop-color="#51545c"/><stop offset=".35" stop-color="#18191f"/><stop offset=".7" stop-color="#303139"/><stop offset="1" stop-color="#09090b"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#FF6D00" stop-opacity=".55"/><stop offset="1" stop-color="#FF1744" stop-opacity="0"/></radialGradient>
+</defs><rect width="900" height="200" fill="#101014"/><path d="M0 0h8v200H0" fill="#00e5ff"/><path d="M32 24H868M32 176H868" stroke="#35343b"/><text x="44" y="75" fill="#F5F5F7" font-family="Arial,sans-serif" font-size="36" font-weight="700">Habit Tracker</text><text x="46" y="115" fill="#c3c3cb" font-family="monospace" font-size="15">ORGANIZAÇÃO / PROTÓTIPO</text><path d="M705 145h24V99h-24Zm43 0h24V73h-24Zm43 0h24V51h-24Z" fill="none" stroke="#00e5ff" stroke-width="2"/></svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+<title id="title">concept-b</title><desc id="desc">Composição geométrica IGNIS em preto, vermelho, laranja e ciano.</desc>
+<defs>
+ <linearGradient id="hot" x2="1" y2="1"><stop stop-color="#FF1744"/><stop offset=".55" stop-color="#FF6D00"/><stop offset="1" stop-color="#FFD600"/></linearGradient>
+ <linearGradient id="metal" x2=".8" y2="1"><stop stop-color="#51545c"/><stop offset=".35" stop-color="#18191f"/><stop offset=".7" stop-color="#303139"/><stop offset="1" stop-color="#09090b"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#FF6D00" stop-opacity=".55"/><stop offset="1" stop-color="#FF1744" stop-opacity="0"/></radialGradient>
+</defs><rect width="1200" height="400" fill="#050505"/><path d="M0 315H1200M0 316L1200 316M710 0V400" stroke="#27272f"/><path d="M0 0H270L225 4H0" fill="url(#hot)"/>
+<text x="66" y="62" fill="#ff9f80" font-family="monospace" font-size="15" letter-spacing="4">IGNIS / PERSONAL SYSTEM</text>
+<text x="64" y="153" fill="#F5F5F7" font-family="Arial,sans-serif" font-size="62" font-weight="700" letter-spacing="-2">Nicolas Natario</text>
+<text x="67" y="194" fill="#c7c7cf" font-family="Arial,sans-serif" font-size="22">Desenvolvimento de software</text>
+<path d="M67 233H135" stroke="url(#hot)" stroke-width="4"/>
+<text x="67" y="273" fill="#A1A1AA" font-family="monospace" font-size="15">BUILD / EXPLORE / EVOLVE</text>
+<text x="67" y="361" fill="#8e8e98" font-family="monospace" font-size="12">PROFILE CONCEPT — PREVIEW</text><circle cx="948" cy="205" r="177" fill="url(#glow)"/><g stroke-width="2" stroke-linejoin="round">
+<path d="M770 240L940 145 1104 236 935 332Z" fill="#101014" stroke="#473334"/><path d="M770 240V259L935 351V332Z" fill="#15151a" stroke="#493030"/><path d="M935 332V351L1104 255V236Z" fill="#242027" stroke="#764336"/>
+<path d="M787 215L948 126 1090 205 929 297Z" fill="none" stroke="#00e5ff" opacity=".45"/>
+<path d="M916 92l75-42 76 42-76 44Z" fill="url(#metal)" stroke="#ff6d00"/><path d="M916 92v70l75 44v-70Z" fill="#19171c" stroke="#ff6d00"/><path d="M991 136l76-44v70l-76 44Z" fill="#3d2623" stroke="#ff6d00"/>
+<path d="M820 150l48-27 47 27-47 27Z" fill="#1d1d23" stroke="#00e5ff"/><path d="M820 150v38l48 27v-38Z" fill="#111116" stroke="#00e5ff"/><path d="M868 177l47-27v38l-47 27Z" fill="#183035" stroke="#00e5ff"/>
+<path d="M954 240l55-30 55 30-55 31Z" fill="#393033" stroke="#ffba28"/><path d="M954 240v37l55 32v-38Z" fill="#19151a" stroke="#ffba28"/><path d="M1009 271l55-31v37l-55 32Z" fill="#503024" stroke="#ffba28"/>
+<path d="M868 120V77M1055 186v-30" stroke="#a1a1aa" stroke-dasharray="4 6"/><circle cx="868" cy="72" r="4" fill="#00e5ff"/><circle cx="1055" cy="151" r="4" fill="#ffd600"/></g></svg>
